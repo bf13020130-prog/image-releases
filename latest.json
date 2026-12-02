@@ -5,6 +5,7 @@
   "publishedAt": "2026-12-01T09:38:21.464Z",
   "minimumUpdaterVersion": 1,
   "notes": [
+    "macOS（Apple Silicon / Intel）开放推广图工作台、素材库、内置 Agent 设计和推广 MCP；已装同版本请手动替换。Windows ZIP 不变。",
     "[修复] Windows 便携更新助手统一比较规范化后的路径，避免同一个安装目录使用短路径时被误拒绝。",
     "[调整] 推广图新稿优先使用本单供稿，并按附件用途限制借鉴；原图保存后支持逐图验收，并提示 GPT 商品瓶型风险。",
     "[新增] 推广图设计支持独立并发，默认同时 8 单、偏好可调，超额任务排队，不占用其他工作台的生图名额。",
@@ -60,22 +61,22 @@
     "darwin-arm64": {
       "kind": "mac-electron-updater",
       "tag": "v0.20.5",
-      "name": "image-0.20.5-mac-arm64.zip",
-      "size": 274623108,
-      "sha256": "087fddbe34f67c8f0134b03778d9eec264973b097885661a37c15ac07e5074c3",
-      "dmgName": "image-0.20.5-mac-arm64.dmg",
-      "dmgSha256": "29abbac2c022807a804b04dcdf2bc5f4f30c5a6697b67129bc576167148c33f2",
-      "dmgSize": 272246518
+      "name": "image-0.20.5-mac-arm64-promo-fix.zip",
+      "size": 274623121,
+      "sha256": "7a8a8569fcb9335f784e5869bebd656a25d968a1a6c5e056891a55146c8a9f0e",
+      "dmgName": "image-0.20.5-mac-arm64-promo-fix.dmg",
+      "dmgSha256": "7af1edb24a629e5b795ba39ce5a3c8d77a3c8e3feb40d9aaf0d1e1bbd08b9184",
+      "dmgSize": 272245533
     },
     "darwin-x64": {
       "kind": "mac-electron-updater",
       "tag": "v0.20.5",
-      "name": "image-0.20.5-mac-x64.zip",
-      "size": 292206932,
-      "sha256": "4f7f4102a8dbdba45200b1d10f297e2541642de4a86d62c7d91f3bb6ff68c080",
-      "dmgName": "image-0.20.5-mac-x64.dmg",
-      "dmgSha256": "3b190cd7987af1257f1ba76f41f2a2f47cc77e05b934265671313c5301723b01",
-      "dmgSize": 289583628
+      "name": "image-0.20.5-mac-x64-promo-fix.zip",
+      "size": 292206950,
+      "sha256": "15da67e845b429bb288bf367e5a721f80becfc5bcbeac376a4e41d95f07f68d7",
+      "dmgName": "image-0.20.5-mac-x64-promo-fix.dmg",
+      "dmgSha256": "adaca60c9fe8372cbb717bc76ff0727b867ceac3e7c7dacf8f2cf550c33027bb",
+      "dmgSize": 289578011
     }
   }
 }
